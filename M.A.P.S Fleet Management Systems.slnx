@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="M.A.P.S Fleet Management Systems/M.A.P.S Fleet Management Systems.vcxproj" />
+</Solution>
